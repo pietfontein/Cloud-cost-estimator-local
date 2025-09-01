@@ -1,0 +1,15 @@
+provider,region,service,key,unit,price
+aws,us-east-1,ec2,EC2_t3_micro_per_hour,hour,0.0104
+aws,us-east-1,ec2,EC2_t3_medium_per_hour,hour,0.0416
+aws,us-east-1,ec2,EC2_m5_large_per_hour,hour,0.096
+aws,us-east-1,ebs,EBS_gp3_per_gb_month,gb-month,0.08
+aws,us-east-1,ebs,EBS_gp2_per_gb_month,gb-month,0.10
+aws,us-east-1,s3,S3_Standard_per_gb_month,gb-month,0.023
+aws,us-east-1,s3,S3_Requests_per_million,million-requests,0.40
+aws,us-east-1,network,DataTransfer_out_per_gb,gb,0.09
+aws,us-east-1,elb,ALB_per_hour,hour,0.027
+aws,us-east-1,rds,RDS_mysql_db.t3.micro_per_hour,hour,0.017
+aws,us-east-1,lambda,Lambda_per_million_requests,million-requests,0.20
+aws,us-east-1,lambda,Lambda_gb_second,gb-second,0.0000166667
+aws,us-east-1,nat,NATGW_per_hour,hour,0.048
+aws,us-east-1,nat,NATGW_per_gb_data,gb,0.045

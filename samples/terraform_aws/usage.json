@@ -1,0 +1,18 @@
+{
+  "data_transfer_gb_out": 200,
+  "s3_default": {
+    "storage_gb": 500,
+    "monthly_requests_millions": 1
+  },
+  "lambda_default": {
+    "monthly_requests": 1000000,
+    "avg_duration_ms": 100
+  },
+  "aws_s3_bucket.assets": {
+    "storage_gb": 800
+  },
+  "aws_lambda_function.fn": {
+    "monthly_requests": 1500000,
+    "avg_duration_ms": 120
+  }
+}

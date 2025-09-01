@@ -1,0 +1,23 @@
+{
+  "aws_instance": {
+    "cost_fn": "cost_ec2_instance"
+  },
+  "aws_ebs_volume": {
+    "cost_fn": "cost_ebs_volume"
+  },
+  "aws_s3_bucket": {
+    "cost_fn": "cost_s3_bucket"
+  },
+  "aws_lb": {
+    "cost_fn": "cost_alb"
+  },
+  "aws_db_instance": {
+    "cost_fn": "cost_rds_instance"
+  },
+  "aws_lambda_function": {
+    "cost_fn": "cost_lambda"
+  },
+  "__global_data_transfer__": {
+    "cost_fn": "cost_data_transfer_out"
+  }
+}
